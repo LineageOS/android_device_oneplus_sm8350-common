@@ -142,6 +142,12 @@ on property:vendor.display.lcd_density=640
 on boot && property:persist.vendor.usb.controller.default=*
     setprop vendor.usb.controller ${persist.vendor.usb.controller.default}
 
+# Overrides the 1024/burst 2 written by init.qcom.usb.rc on the same trigger;
+# this file is imported after it, so these writes run last.
+on property:vendor.usb.uvc.function.init=1
+    write /config/usb_gadget/g1/functions/uvc.0/streaming_maxpacket 1024
+    write /config/usb_gadget/g1/functions/uvc.0/streaming_maxburst 0
+
 on init && property:ro.boot.mode=charger
     mount_all /vendor/etc/charger_fw_fstab.qti --early
     write /sys/kernel/boot_adsp/boot 1
