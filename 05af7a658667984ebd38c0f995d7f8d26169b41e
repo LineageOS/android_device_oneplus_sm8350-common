@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "255510a7_822173b3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-20T23:27:42Z",
+      "side": 1,
+      "message": "Is it working? Please don\u0027t use LLM to reply in Gerrit.",
+      "revId": "05af7a658667984ebd38c0f995d7f8d26169b41e",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
